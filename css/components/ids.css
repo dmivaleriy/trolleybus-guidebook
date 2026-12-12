@@ -110,6 +110,7 @@
       font-size: 2.4em;
       font-weight: 650;
     }
+
     &.XS {
       font-size: 1.5em;
       font-weight: 600;
@@ -236,10 +237,12 @@
     &.ids__figure__XXS {
       width: 25%;
     }
+
     &.XS,
     &.ids__figure__XS {
       width: 50%;
     }
+
     &.S,
     &.ids__figure__S {
       width: 75%;
