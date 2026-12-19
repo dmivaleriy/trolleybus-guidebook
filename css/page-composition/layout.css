@@ -150,9 +150,15 @@ footer {
 
 /* Горизонтальная прокрутка картинок */
 .scrollable {
-  --fadeSize: 18px;
+  --fadeSize: calc(var(--ids__density) * 0.6rem);
   width: 100%;
   position: relative;
+
+  @media (width > 768px) {
+    width: 70%;
+    margin: 0 auto;
+    --fadeSize: 0;
+  }
 }
 
 .scrollable::before,
@@ -182,10 +188,12 @@ footer {
   overflow: scroll;
   -webkit-overflow-scrolling: touch;
   /* Сохраняем инерцию, «оттягивание» прокрутки на мобильном */
-  padding: 0 var(--fadeSize);
 }
 
 .scrollable__in img {
+
+
   min-width: 768px;
+  padding: 0 var(--fadeSize);
   /* Обязательно задаём минимальную ширину содержимого, чтобы оно не ужималось больше нужного по ширине контейнера  */
 }
