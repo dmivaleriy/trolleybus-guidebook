@@ -115,6 +115,16 @@
       font-size: 1.5em;
       font-weight: 600;
     }
+
+    &.logo {
+      color: var(--ids__color-blue-500);
+      font-size: 7em;
+      line-height: 0.85;
+
+      @media (width < 768px) {
+        font-size: 3.4em;
+      }
+    }
   }
 
   & h2 {
