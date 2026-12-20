@@ -44,36 +44,34 @@
   </header>
 
   <main>
-    <div class="ids__space XL"></div>
-    <div class="ids__wrapper">
+    <!-- <ids-navbar></ids-navbar> -->
+    <div class="ids__wrapper ">
       <h1 class="logo">Справочник <br>водителя <br>троллейбуса</h1>
       <div class="section" id="intro">
         <div class="ids__text-width">
-          <p class="">Информация для интересующихся, курсантов и профессионалов.
+          <p class="logo">Информация для интересующихся, курсантов и профессионалов.
           </p>
-          <ids-navbar></ids-navbar>
         </div>
       </div>
     </div>
-    <!-- <div class="ids__space L"></div> -->
-
 
     <div class="ids__wrapper">
       <div class="ids__space L"></div>
-      <div class="ids__text-width">
-        <ids-nav-item id="schedule" label="Программа">
-          <h2>Программа обучения</h2>
-          <p>Обучение длится 5,5 месяцев. Заниматься нужно 6 дней в неделю: 3 дня в классе с 17 до 21 ч., 3 дня заочно.
-            Результат — квалификация водителя троллейбуса III класса с трудоустройством.
-          </p>
-        </ids-nav-item>
-      </div>
+      <!-- <div class="ids__text-width"> -->
+      <ids-nav-item id="schedule" label="Программа">
+        <h2>Программа</h2>
+        <!--         <p class="loud">Обучение длится 5,5 месяцев. Результат — квалификация водителя троллейбуса III класса
+          с трудоустройством.
+        </p> -->
+      </ids-nav-item>
+      <!-- </div> -->
     </div>
-    <div class="ids__space S"></div>
+    <!-- <div class="ids__space S"></div> -->
 
     <div class="scrollable">
       <div class="scrollable__in">
-        <img src="images/uw.jpg" alt="…">
+
+        <img src="images/drivers-path.svg" alt="…">
       </div>
     </div>
 
@@ -92,10 +90,12 @@
     <div class="ids__wrapper">
       <!-- <div class="ids__space M"></div> -->
       <div class="ids__sequence XL gap-L">
+
+
         <div class="ids__sequence-item">
           <a href="notes/movement.html">
             <ids-gen-cover class="ids__rounded" palette="prism" seed-a="17" seed-b="14">
-              <h1>Организация движения</h1>
+              <h1 class="cover">Организация движения</h1>
             </ids-gen-cover>
           </a>
         </div>
@@ -103,7 +103,7 @@
         <div class="ids__sequence-item">
           <a href="https://intuition.team/ru/how-to-design-with-code">
             <ids-gen-cover class="ids__rounded" palette="prism" seed-a="31" seed-b="1">
-              <h1>Электроснабжение</h1>
+              <h1 class="cover">Электроснабжение</h1>
             </ids-gen-cover>
           </a>
         </div>
@@ -111,7 +111,7 @@
         <div class="ids__sequence-item">
           <a href="https://intuition.team/ru/how-to-design-with-code">
             <ids-gen-cover class="ids__rounded" palette="prism" seed-a="16" seed-b="75">
-              <h1>Пневмооборудование</h1>
+              <h1 class="cover">Пневмо-<br>оборудование</h1>
             </ids-gen-cover>
           </a>
         </div>
@@ -119,15 +119,15 @@
         <div class="ids__sequence-item">
           <a href="https://intuition.team/ru/how-to-design-with-code">
             <ids-gen-cover class="ids__rounded" palette="prism" seed-a="43" seed-b="84">
-              <h1>Основы электротехники</h1>
+              <h1 class="cover">Основы электротехники</h1>
             </ids-gen-cover>
           </a>
         </div>
 
         <div class="ids__sequence-item">
           <a href="https://intuition.team/ru/how-to-design-with-code">
-            <ids-gen-cover class="ids__rounded" palette="prism" seed-a="43" seed-b="84">
-              <h1>Устройство троллейбуса</h1>
+            <ids-gen-cover class="ids__rounded" palette="prism" seed-a="3" seed-b="84">
+              <h1 class="cover">Устройство троллейбуса</h1>
             </ids-gen-cover>
           </a>
         </div>
@@ -141,7 +141,7 @@
       <div class="section" id="font">
         <!-- <div class="ids__space"></div> -->
         <div class="ids__text-width">
-          <h3>Трудовой кодекс</h3>
+          <h2>Трудовой кодекс</h2>
           <p>
             В IDS по умолчанию используется шрифт <a href="https://rsms.me/inter/" target="_BLANK">Inter</a>,
             вариативная веб-версия. Он классный!
@@ -165,7 +165,7 @@
       <div class="section" id="density">
         <div class="ids__space"></div>
         <div class="ids__text-width">
-          <h3>Первая помощь</h3>
+          <h2>Первая помощь</h2>
           <p>Разным шрифтам подходит разная плотность вёрстки. Кроме того, плотность это эстетический выбор — иногда
             нужна тесная вёрстка, иногда воздушная.</p>
           <p>
@@ -182,7 +182,7 @@
       <div class="section" id="fluid">
         <div class="ids__space"></div>
         <div class="ids__text-width">
-          <h3>Охрана труда</h3>
+          <h2>Охрана труда</h2>
           <p>
             IDS считает, что есть только два типа устройств: mobile и desktop. Это определяется по ширине вьюпорта
             (если
@@ -245,17 +245,17 @@
         <div class="ids__sequence L gap-L">
           <div class="ids__sequence-item ids__rounded">
             <figure style="margin:0;padding:0">
-              <img src="images/books/book.png" alt="Photo by Jan van der Wolf" />
+              <img src="images/books/book1.jpg" alt="Photo by Jan van der Wolf" />
             </figure>
           </div>
           <div class="ids__sequence-item ids__rounded">
             <figure style="margin:0;padding:0">
-              <img src="images/books/book.png" alt="Photo by Jan van der Wolf" />
+              <img src="images/books/book1.jpg" alt="Photo by Jan van der Wolf" />
             </figure>
           </div>
           <div class="ids__sequence-item ids__rounded">
             <figure style="margin:0;padding:0">
-              <img src="images/books/book.png" alt="Photo by Jan van der Wolf" />
+              <img src="images/books/book1.jpg" alt="Photo by Jan van der Wolf" />
             </figure>
           </div>
         </div>

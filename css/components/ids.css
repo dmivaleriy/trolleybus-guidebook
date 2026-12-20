@@ -83,6 +83,10 @@
         }
       }
     }
+
+    &.logo {
+      color: var(--ids__code);
+    }
   }
 
   & h1,
@@ -117,13 +121,18 @@
     }
 
     &.logo {
-      color: var(--ids__color-blue-500);
+      color: var(--ids__link);
       font-size: 7em;
       line-height: 0.85;
 
       @media (width < 768px) {
         font-size: 3.4em;
       }
+    }
+
+    &.cover {
+      line-height: 1;
+      padding-bottom: .2em;
     }
   }
 
