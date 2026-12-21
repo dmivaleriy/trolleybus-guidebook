@@ -87,6 +87,14 @@
     &.logo {
       color: var(--ids__code);
     }
+
+    &.sidenote {
+      color: var(--ids__link);
+      font-weight: 600;
+      font-size: 1.5em;
+      line-height: calc(var(--ids__density) / 1.1);
+      /* margin-bottom: 0.6em; */
+    }
   }
 
   & h1,

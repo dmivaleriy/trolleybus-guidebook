@@ -195,3 +195,57 @@ footer {
   padding: 0 var(--fadeSize);
   /* Обязательно задаём минимальную ширину содержимого, чтобы оно не ужималось больше нужного по ширине контейнера  */
 }
+
+/* Две колонки текста */
+.two-column-text {
+  display: flex;
+  gap: var(--ids__spacer-m);
+  /* background-color: chartreuse; */
+  /* width: 5%; */
+
+  & .first-column {
+    /* background-color: rgb(255, 208, 0); */
+    width: 65%;
+
+    @media (width < 768px) {
+      width: 100%;
+    }
+  }
+
+  & .second-column {
+    /* background-color: rgb(0, 136, 255); */
+    flex-wrap: nowrap;
+    width: 35%;
+
+    @media (width < 768px) {
+      width: 100%;
+    }
+  }
+
+  @media (width < 768px) {
+    flex-wrap: wrap;
+    gap: var(--ids__spacer-s);
+    /* flex-direction: column; */
+    /* columns: 1; */
+  }
+}
+
+
+.header-link {
+  /* position: fixed; */
+  font-weight: 600;
+  /* background-color: violet; */
+  z-index: 1;
+  /* background-color: var(--ids__link); */
+  /* padding: 10px; */
+  /* padding: calc(var(--ids__density) * 0.6rem); */
+  /* background-color: var(--ids__background); */
+  /* border-radius: var(--ids__radius-s); */
+  padding-top: 1.6em;
+
+  @media (width > 768px) {
+    padding-top: 0.6em;
+    position: fixed;
+    left: 0.6em;
+  }
+}

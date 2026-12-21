@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <title>Справочник водителя троллейбуса</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preload" href="fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    (function () {
+      var theme = localStorage.getItem("ids-theme");
+      if (theme === "dark" || (!theme && matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.classList.add("dark");
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/tokens/palette.css">
+  <link rel="stylesheet" href="css/tokens/colors.css">
+  <link rel="stylesheet" href="css/tokens/scales.css">
+  <link rel="stylesheet" href="css/settings.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/page-composition/layout.css">
+  <link rel="stylesheet" href="css/components/ids.css">
+  <link rel="stylesheet" href="css/components/gallery.css">
+  <link rel="stylesheet" href="css/components/navbar.css">
+  <link rel="stylesheet" href="css/components/promo-block.css">
+  <link rel="stylesheet" href="css/components/footnotes.css">
+  <link rel="stylesheet" href="css/components/theme-toggle.css">
+  <link rel="stylesheet" href="css/components/gen-cover.css">
+  <style>
+    /* Подсветка примеров в документации */
+    .guide-tint {
+      background-color: color-mix(in srgb, var(--ids__accent) 10%, transparent);
+    }
+  </style>
+</head>
+
+<body class="ids">
+  <header>
+    <button class="ids__theme-toggle" role="switch" aria-checked="false" aria-label="Тёмная тема">
+      <span class="ids__theme-toggle__track"><span class="ids__theme-toggle__thumb"></span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- <ids-navbar></ids-navbar> -->
+    <div class="ids__wrapper ">
+      <h1 class="logo">Справочник <br>водителя <br>троллейбуса</h1>
+      <div class="section" id="intro">
+        <div class="ids__text-width">
+          <p class="logo">Информация для интересующихся, курсантов и профессионалов.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ids__wrapper">
+      <div class="ids__space L"></div>
+      <!-- <div class="ids__text-width"> -->
+      <ids-nav-item id="schedule" label="Программа">
+        <h2>Программа</h2>
+        <!--         <p class="loud">Обучение длится 5,5 месяцев. Результат — квалификация водителя троллейбуса III класса
+          с трудоустройством.
+        </p> -->
+      </ids-nav-item>
+      <!-- </div> -->
+    </div>
+    <!-- <div class="ids__space S"></div> -->
+
+    <div class="scrollable">
+      <div class="scrollable__in">
+
+        <img src="images/drivers-path.svg" alt="…">
+      </div>
+    </div>
+
+    <div class="ids__wrapper">
+      <div class="ids__space L"></div>
+      <div class="ids__text-width">
+        <ids-nav-item id="notes" label="Конспекты">
+          <h2>Конспекты</h2>
+        </ids-nav-item>
+      </div>
+    </div>
+
+
+
+
+    <div class="ids__wrapper">
+      <!-- <div class="ids__space M"></div> -->
+      <div class="ids__sequence XL gap-L">
+
+
+        <div class="ids__sequence-item">
+          <a href="notes/movement.html">
+            <ids-gen-cover class="ids__rounded" palette="prism" seed-a="17" seed-b="14">
+              <h1 class="cover">Организация движения</h1>
+            </ids-gen-cover>
+          </a>
+        </div>
+
+        <div class="ids__sequence-item">
+          <a href="https://intuition.team/ru/how-to-design-with-code">
+            <ids-gen-cover class="ids__rounded" palette="prism" seed-a="31" seed-b="1">
+              <h1 class="cover">Электроснабжение</h1>
+            </ids-gen-cover>
+          </a>
+        </div>
+
+        <div class="ids__sequence-item">
+          <a href="https://intuition.team/ru/how-to-design-with-code">
+            <ids-gen-cover class="ids__rounded" palette="prism" seed-a="16" seed-b="75">
+              <h1 class="cover">Пневмо-<br>оборудование</h1>
+            </ids-gen-cover>
+          </a>
+        </div>
+
+        <div class="ids__sequence-item">
+          <a href="https://intuition.team/ru/how-to-design-with-code">
+            <ids-gen-cover class="ids__rounded" palette="prism" seed-a="43" seed-b="84">
+              <h1 class="cover">Основы электротехники</h1>
+            </ids-gen-cover>
+          </a>
+        </div>
+
+        <div class="ids__sequence-item">
+          <a href="https://intuition.team/ru/how-to-design-with-code">
+            <ids-gen-cover class="ids__rounded" palette="prism" seed-a="3" seed-b="84">
+              <h1 class="cover">Устройство троллейбуса</h1>
+            </ids-gen-cover>
+          </a>
+        </div>
+
+      </div>
+
+
+
+
+
+      <div class="section" id="font">
+        <!-- <div class="ids__space"></div> -->
+        <div class="ids__text-width">
+          <h2>Трудовой кодекс</h2>
+          <p>
+            В IDS по умолчанию используется шрифт <a href="https://rsms.me/inter/" target="_BLANK">Inter</a>,
+            вариативная веб-версия. Он классный!
+            Но дизайн-система не завязана на конкретный шрифт, вы можете подключить любой. Достаточно положить файлы
+            шрифта в папку <code>fonts</code> и отредактировать раздел
+            Fonts в файле <code>css/settings.css</code>. Постарайтесь не пиратить шрифты.
+          </p>
+          <aside>
+            <p>
+              Когда подключаете отдельные шрифтовые файлы для разной насыщенности (например, <code>regular</code> и
+              <code>bold</code>), убедитесь, что числовые значения в свойстве <code>font-weight</code> везде-везде
+              соответствуют насыщенности подключённого файла, указанной в блоке <code>@font-face</code>. Разные
+              браузеры
+              по-разному реагируют на несоответствие, могут добавлять буквам
+              обводку, чтобы восполнить «недостающую» жирность.
+            </p>
+          </aside>
+        </div>
+      </div>
+
+      <div class="section" id="density">
+        <div class="ids__space"></div>
+        <div class="ids__text-width">
+          <h2>Первая помощь</h2>
+          <p>Разным шрифтам подходит разная плотность вёрстки. Кроме того, плотность это эстетический выбор — иногда
+            нужна тесная вёрстка, иногда воздушная.</p>
+          <p>
+            В IDS есть переменная <code>--ids__density</code>, которая влияет на интерлиньяж текста, а также на поля
+            и
+            отступы всех текстовых элементов. Чтобы настроить плотность
+            вёрстки, попробуйте сначала найти оптимальное значение этой переменной, а потом уже редактировать
+            отдельные
+            стили.
+          </p>
+        </div>
+      </div>
+
+      <div class="section" id="fluid">
+        <div class="ids__space"></div>
+        <div class="ids__text-width">
+          <h2>Охрана труда</h2>
+          <p>
+            IDS считает, что есть только два типа устройств: mobile и desktop. Это определяется по ширине вьюпорта
+            (если
+            упрощать, это ширина окна браузера): меньше 768 px —
+            значит мобила, больше — десктоп.
+          </p>
+          <p>
+            IDS реализует концепцию Fluid Typography — это когда в зависимости от ширины вьюпорта рассчитывается
+            значение font-size для всего документа (элемента <code>html</code>), а затем единицы em или
+            rem используются не только для текста, но и для полей, отступов, радиусов скруглений, а иногда и
+            габаритов
+            отдельных элементов.
+          </p>
+          <aside>
+            <p>Конечно, толщину обводки уместнее задавать в px, а для размеров, зависящих от габаритов родительских
+              контейнеров, подойдут только %, vh и vw.</p>
+          </aside>
+        </div>
+      </div>
+
+
+      <div class="section">
+        <div class="ids__space L"></div>
+        <div class="ids__text-width">
+          <ids-nav-item id="rules" label="ПДД">
+            <h2>Правила дорожного движения</h2>
+          </ids-nav-item>
+          <p>
+            IDS не использует модульные сетки или колонки для организации пространства страницы. Всё проще: страница
+            состоит из «этажей», они идут сверху вниз друг за другом,
+            каждый занимает всю доступную ширину и может быть любой высоты. Такой подход не мешает внутри этажа
+            создавать модульные сетки и сложные композиции, но
+            изолированность этажей позволяет легко менять их местами и избавляет от какой-либо взаимозависимости.
+          </p>
+        </div>
+      </div>
+
+      <!-- <div class="ids__space S"></div> -->
+      <div class="ids__text-width">
+        <ids-nav-item id="law" label="Первая помощь">
+          <h2>Оказание первой помощи</h2>
+        </ids-nav-item>
+      </div>
+
+      <div class="section">
+        <div class="ids__space L"></div>
+        <div class="ids__text-width">
+          <ids-nav-item id="library" label="Библиотека">
+            <h2>Библиотека</h2>
+          </ids-nav-item>
+          <p>
+            IDS не использует модульные сетки или колонки для организации пространства страницы. Всё проще: страница
+            состоит из «этажей», они идут сверху вниз друг за другом,
+            каждый занимает всю доступную ширину и может быть любой высоты. Такой подход не мешает внутри этажа
+            создавать модульные сетки и сложные композиции, но
+            изолированность этажей позволяет легко менять их местами и избавляет от какой-либо взаимозависимости.
+          </p>
+        </div>
+        <div class="ids__space S"></div>
+        <div class="ids__sequence L gap-L">
+          <div class="ids__sequence-item ids__rounded">
+            <figure style="margin:0;padding:0">
+              <img src="images/books/book1.jpg" alt="Photo by Jan van der Wolf" />
+            </figure>
+          </div>
+          <div class="ids__sequence-item ids__rounded">
+            <figure style="margin:0;padding:0">
+              <img src="images/books/book1.jpg" alt="Photo by Jan van der Wolf" />
+            </figure>
+          </div>
+          <div class="ids__sequence-item ids__rounded">
+            <figure style="margin:0;padding:0">
+              <img src="images/books/book1.jpg" alt="Photo by Jan van der Wolf" />
+            </figure>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="ids__space XL"></div>
+
+
+
+
+  </main>
+
+  <script src="./js/lib/photoswipe.umd.min.js"></script>
+  <script src="./js/lib/photoswipe-lightbox.umd.min.js"></script>
+  <script src="./js/gallery.js"></script>
+
+  <script src="./js/sleepy.js"></script>
+  <script src="./js/footnotes.js"></script>
+  <script src="./js/navbar.js"></script>
+  <script src="./js/promo-block.js"></script>
+  <script src="./js/theme-toggle.js"></script>
+  <script src="./js/gen-cover.js"></script>
+  <script src="./js/gen-cover-demo.js"></script>
+</body>
+
+</html>
