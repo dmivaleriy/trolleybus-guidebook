@@ -84,7 +84,7 @@
       }
     }
 
-    &.logo {
+    &.logoSecondary {
       color: var(--ids__code);
     }
 
@@ -129,9 +129,10 @@
     }
 
     &.logo {
-      color: var(--ids__link);
+      color: var(--ids__color-blue-500);
       font-size: 7em;
       line-height: 0.85;
+      margin-bottom: 0;
 
       @media (width < 768px) {
         font-size: 3.4em;

@@ -156,9 +156,9 @@ footer {
   position: relative;
 
   @media (width > 768px) {
-    width: 70%;
+    /* width: 90%; */
     margin: 0 auto;
-    --fadeSize: 0;
+    /* --fadeSize: 0.6rem; */
   }
 }
 
@@ -192,7 +192,8 @@ footer {
 }
 
 .scrollable__in img {
-  min-width: 768px;
+  /* min-width: 768px; */
+  min-width: 950px;
   padding: 0 var(--fadeSize);
   /* Обязательно задаём минимальную ширину содержимого, чтобы оно не ужималось больше нужного по ширине контейнера  */
 }
