@@ -195,7 +195,7 @@ footer {
 
 .scrollable__in img {
   /* min-width: 768px; */
-  min-width: 950px;
+  min-width: 1200px;
   padding: 0 var(--fadeSize);
   /* Обязательно задаём минимальную ширину содержимого, чтобы оно не ужималось больше нужного по ширине контейнера  */
 }
