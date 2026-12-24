@@ -84,7 +84,7 @@
       }
     }
 
-    &.logoSecondary {
+    &.logo {
       color: var(--ids__code);
     }
 

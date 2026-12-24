@@ -188,6 +188,8 @@ footer {
 .scrollable__in {
   overflow: scroll;
   -webkit-overflow-scrolling: touch;
+  /* background-color: blue; */
+  /* margin-left: 15%; */
   /* Сохраняем инерцию, «оттягивание» прокрутки на мобильном */
 }
 

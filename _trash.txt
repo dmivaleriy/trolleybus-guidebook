@@ -1,4 +1,66 @@
+      <div class="ids__sequence L gap-M">
+        <div class="ids__sequence-item">
+          <div class="ids__inline-gallery" style="--img-aspect-ratio: 1012/580;">
+            <img src="images/kodeks.jpg">
+            <a href="pages/kodeks.html">
+              <!-- <strong>Трудовой кодекс</strong> -->
+            </a>
+          </div>
+        </div>
 
+
+        <div class="ids__sequence-item">
+          <div class="ids__inline-gallery" style="--img-aspect-ratio: 1012/580;">
+            <img src="images/movement.jpg">
+            <a href="pages/movement.html">
+              <!-- <strong>Организация движения</strong> -->
+            </a>
+          </div>
+        </div>
+
+        <div class="ids__sequence-item">
+          <div class="ids__inline-gallery" style="--img-aspect-ratio: 1012/580;">
+            <img src="images/first-aid.jpg">
+            <a href="pages/first-aid.html">
+              <!-- <strong>Оказание первой помощи</strong> -->
+            </a>
+          </div>
+        </div>
+
+        <div class="ids__sequence-item">
+          <div class="ids__inline-gallery" style="--img-aspect-ratio: 1012/580;">
+            <img src="images/electro.jpg">
+            <a href="pages/electro.html">
+              <!-- <strong>Электроснабжение</strong> -->
+            </a>
+          </div>
+        </div>
+
+        <div class="ids__sequence-item">
+          <div class="ids__inline-gallery" style="--img-aspect-ratio: 1012/580;">
+            <img src="images/psycho.jpg">
+            <a href="pages/psychophysiology.html">
+              <!-- <strong>Психофизиология</strong> -->
+            </a>
+          </div>
+        </div>
+        <div class="ids__sequence-item">
+          <div class="ids__inline-gallery" style="--img-aspect-ratio: 1012/580;">
+            <img src="images/pnevmo.jpg">
+            <a href="pages/psychophysiology.html">
+              <!-- <strong>Пневмооборудование</strong> -->
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+
+
+      
     <div class="ids__space M"></div>
     <div class="ids__wrapper">
 
