@@ -244,6 +244,13 @@
     @media (width < 768px) {
       padding-right: calc(var(--ids__density) * 0.75em);
     }
+
+    &.path {
+      /* background-color: blue; */
+      /* padding-left: 0; */
+      /* padding-right: 0; */
+      padding: 0;
+    }
   }
 
   & code {

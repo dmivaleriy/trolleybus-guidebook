@@ -177,12 +177,12 @@ footer {
 
 .scrollable::before {
   left: 0;
-  background: linear-gradient(to right, var(--ids__background), transparent);
+  background: linear-gradient(to right, var(--ids__surface), transparent);
 }
 
 .scrollable::after {
   right: 0;
-  background: linear-gradient(to left, var(--ids__background), transparent);
+  background: linear-gradient(to left, var(--ids__surface), transparent);
 }
 
 .scrollable__in {
@@ -194,8 +194,7 @@ footer {
 }
 
 .scrollable__in img {
-  /* min-width: 768px; */
-  min-width: 1200px;
+  min-width: 900px;
   padding: 0 var(--fadeSize);
   /* Обязательно задаём минимальную ширину содержимого, чтобы оно не ужималось больше нужного по ширине контейнера  */
 }
