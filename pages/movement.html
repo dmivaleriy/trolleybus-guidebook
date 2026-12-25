@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <title>Организация движения</title>
+  <link rel="icon" type="image/png" href="../images/favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preload" href="../fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    (function () {
+      var theme = localStorage.getItem("ids-theme");
+      if (theme === "dark" || (!theme && matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.classList.add("dark");
+      }
+    })();
+  </script>
+  <script src="../js/emerge.js"></script>
+  <link rel="stylesheet" href="../css/tokens/palette.css">
+  <link rel="stylesheet" href="../css/tokens/colors.css">
+  <link rel="stylesheet" href="../css/tokens/scales.css">
+  <link rel="stylesheet" href="../css/settings.css">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/page-composition/layout.css">
+  <link rel="stylesheet" href="../css/components/ids.css">
+  <link rel="stylesheet" href="../css/components/gallery.css">
+  <link rel="stylesheet" href="../css/components/navbar.css">
+  <link rel="stylesheet" href="../css/components/promo-block.css">
+  <link rel="stylesheet" href="../css/components/footnotes.css">
+  <link rel="stylesheet" href="../css/components/theme-toggle.css">
+  <link rel="stylesheet" href="../css/components/gen-cover.css">
+  <style>
+    /* Подсветка примеров в документации */
+    .guide-tint {
+      background-color: color-mix(in srgb, var(--ids__accent) 10%, transparent);
+    }
+  </style>
+</head>
+
+<body class="ids">
+
+
+  <header>
+    <button class="ids__theme-toggle" role="switch" aria-checked="false" aria-label="Тёмная тема">
+      <span class="ids__theme-toggle__track"><span class="ids__theme-toggle__thumb"></span></span>
+    </button>
+  </header>
+
+  <div class="ids__wrapper">
+
+    <div class="header-link">
+      <a style="text-decoration: none;" href="../">← на главную
+
+
+      </a>
+    </div>
+  </div>
+
+
+  <main>
+    <div class="ids__space M"></div>
+
+    <div class="ids__wrapper">
+      <!-- <div class="ids__space L"></div> -->
+      <div class="ids__text-width">
+
+        <h1>Организация движения</h1>
+        <ids-navbar></ids-navbar>
+        <!-- <h3>Обучение длится 5,5 месяцев. Заниматься нужно 6 дней в неделю: 3 дня в классе с 17 до 21 ч., 3
+            дня заочно.
+            Результат — квалификация водителя троллейбуса III класса с трудоустройством.</h3>
+          <p class="logo">Обучение длится 5,5 месяцев. Заниматься нужно 6 дней в неделю: 3 дня в классе с 17 до 21 ч., 3
+            дня заочно.
+            Результат — квалификация водителя троллейбуса III класса с трудоустройством.
+          </p> -->
+      </div>
+      <!-- <div class="ids__space S"></div> -->
+      <!-- <img class="emerge" src="../images/uw.jpg" alt="…"> -->
+    </div>
+
+
+    <div class="ids__wrapper">
+      <div class="ids__space L"></div>
+      <ids-nav-item id="notes" label="Термины">
+        <h2>Термины</h2>
+
+
+        <div class="two-column-text">
+          <div class="first-column">
+            <p><strong>Поезд</strong> — сформированный, экипированный, снабженный расписанием, путевым листом (книгой
+              поезда) и поездной бригадой троллейбус или трамвай.</p>
+            <p><strong>Рейс</strong> — сформированный, экипированный, снабженный расписанием, путевым листом (книгой
+              поезда) и поездной бригадой троллейбус или трамвай.</p>
+            <p><strong>Укороченный рейс</strong> — сформированный, экипированный, снабженный расписанием, путевым листом
+              (книгой
+              поезда) и поездной бригадой троллейбус или трамвай.</p>
+            <p><strong>Нулевой рейс</strong> — сформированный, экипированный, снабженный расписанием, путевым листом
+              (книгой
+              поезда) и поездной бригадой троллейбус или трамвай.</p>
+            <p><strong>Время оборотного рейса</strong> — сформированный, экипированный, снабженный расписанием, путевым
+              листом (книгой
+              поезда) и поездной бригадой троллейбус или трамвай.</p>
+          </div>
+          <div class="second-column">
+            <p class="sidenote">Вопрос &#8470;&nbsp;6. Расскажите порядок оформления и&nbsp;приема
+              на&nbsp;работу. (Ст.&nbsp;68&nbsp;ТК)
+              При приеме на&nbsp;работу (до&nbsp;подпи.</p>
+          </div>
+        </div>
+
+        <div class="ids__space XL"></div>
+        <h2>Порядок оценки рейсов</h2>
+      </ids-nav-item>
+
+
+      <ids-nav-item id="notes" label="Оценка рейсов">
+
+        <div class="two-column-text">
+          <div class="first-column">
+            <h3>Оценка нулевых рейсов</h3>
+            <p>Текст.</p>
+
+            <div class="ids__space M"></div>
+            <h3>Оценка производственных рейсов</h3>
+            <p>Текст.</p>
+          </div>
+        </div>
+      </ids-nav-item>
+
+      <ids-nav-item id="notes" label="Учет расписания">
+
+        <div class="ids__space XL"></div>
+        <h2>Учет выполнения расписания</h2>
+        <div class="two-column-text">
+          <div class="first-column">
+            <h3>!Оценка нулевых рейсов</h3>
+            <p>Текст.</p>
+
+            <div class="ids__space M"></div>
+            <h3>Оценка производственных рейсов</h3>
+            <p>Текст.</p>
+          </div>
+        </div>
+      </ids-nav-item>
+
+      <ids-nav-item id="notes" label="Учет простоев"></ids-nav-item>
+      <div class="ids__space XL"></div>
+      <h2>Учет внутрисменных простоев</h2>
+      <div class="two-column-text">
+        <div class="first-column">
+          <h3>Причины внутрисменных простоев</h3>
+          <p>Текст.</p>
+
+          <div class="ids__space M"></div>
+          <h3>Виды внутрисменных простоев</h3>
+          <p>Текст.</p>
+
+          <div class="ids__space M"></div>
+          <h3>Учет внутрисменных простоев</h3>
+          <p>Текст.</p>
+        </div>
+      </div>
+      </ids-nav-item>
+    </div>
+
+
+
+
+
+    <div class="ids__wrapper">
+
+      <div class="ids__space XL"></div>
+    </div>
+  </main>
+
+  <script src="../js/lib/photoswipe.umd.min.js"></script>
+  <script src="../js/lib/photoswipe-lightbox.umd.min.js"></script>
+  <script src="../js/gallery.js"></script>
+
+  <script src="../js/sleepy.js"></script>
+  <script src="../js/footnotes.js"></script>
+  <script src="../js/navbar.js"></script>
+  <script src="../js/promo-block.js"></script>
+  <script src="../js/theme-toggle.js"></script>
+  <script src="../js/gen-cover.js"></script>
+  <script src="../js/gen-cover-demo.js"></script>
+</body>
+
+</html>

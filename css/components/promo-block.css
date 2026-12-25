@@ -4,7 +4,7 @@
   position: relative;
   touch-action: pan-y;
 
-  & > img {
+  &>img {
     display: block;
     grid-area: 1/1;
     width: 100%;
@@ -16,11 +16,13 @@
     transition: filter var(--ids__duration-base) var(--ids__easing-base);
   }
 
-  & > img:first-child {
+  &>img:first-child {
     visibility: visible;
   }
 
-  & > a::after {
+  &>a::after {
+    /* mix-blend-mode: multiply; */
+    /* background-color: var(--ids__surface); */
     content: "";
     display: block;
     position: absolute;
@@ -28,9 +30,9 @@
   }
 
   &:hover {
-    &:has(a) > img {
-      filter: brightness(105%);
-      transition: filter var(--ids__duration-instant);
+    &:has(a)>img {
+      /* filter: brightness(105%); */
+      /* transition: filter var(--ids__duration-instant); */
     }
   }
 
