@@ -1,4 +1,5 @@
 .ids {
+  hyphens: auto;
 
   & a {
     color: var(--ids__link);

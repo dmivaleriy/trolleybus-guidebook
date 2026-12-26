@@ -38,8 +38,6 @@
 </head>
 
 <body class="ids">
-
-
   <header>
     <button class="ids__theme-toggle" role="switch" aria-checked="false" aria-label="Тёмная тема">
       <span class="ids__theme-toggle__track"><span class="ids__theme-toggle__thumb"></span></span>
@@ -47,39 +45,29 @@
   </header>
 
   <div class="ids__wrapper">
-
     <div class="header-link">
       <a style="text-decoration: none;" href="../">← на главную
-
-
       </a>
     </div>
   </div>
 
-
   <main>
     <div class="ids__space M"></div>
-
     <div class="ids__wrapper">
-      <!-- <div class="ids__space L"></div> -->
-      <div class="ids__text-width">
+      <div class="ids__space S"></div>
+      <!-- <img class="emerge" src="../images/movement/movement.jpg" alt="…"> -->
+      <h1>Организация движения</h1>
+      <ids-navbar></ids-navbar>
 
-        <h1>Организация движения</h1>
-        <ids-navbar></ids-navbar>
-
-      </div>
-    </div>
-
-
-    <div class="ids__wrapper">
 
       <div class="ids__space L"></div>
       <ids-nav-item id="common" label="Общие положения">
         <h2>Общие положения</h2>
+
         <div class="two-column-text">
           <div class="first-column">
-            <p><strong>Поезд</strong> — сформированный, экипированный, снабженный расписанием, путевым листом (книгой
-              поезда) и поездной бригадой троллейбус или трамвай.</p>
+            <p><strong>Поезд</strong> — сформированный, экипированный, снабженный расписанием, путевым листом и поездной
+              бригадой троллейбус или трамвай.</p>
             <p><strong>Рейс</strong> — пробег поезда от одной конечной станции маршрута до другой.</p>
             <p><strong>Укороченный рейс</strong> — пробег поезда от конечной станции до любого промежуточного пункта
               маршрута, имеющего разворотное кольцо.</p>
@@ -92,7 +80,6 @@
 
           <div class="second-column">
             <ids-gallery class="ids__gallery">
-
               <figure>
                 <a href="../images/movement/rasp.jpg" data-pswp-width="600" data-pswp-height="600">
                   <img class="emerge" src="../images/movement/rasp.jpg" alt="…">
@@ -100,41 +87,145 @@
                 <figcaption>Поездное расписание</figcaption>
               </figure>
             </ids-gallery>
-            <!--             <p class="sidenote">Движение поездов с момента выхода из депо осуществляется по поездным расписаниям.
-            </p> -->
           </div>
         </div>
-        <div class="ids__space XL"></div>
-        <p>1.6. Учет выполнения расписания ведется по рейсам.</p>
-        <p>1.7. Учет и оценка выполненных рейсов производится Службой движения по данным «1С. Центр спутникового
-          мониторинга „ГЛОНАСС“».</p>
-        <p>1.8. Движение поездов с момента выхода из депо осуществляется по поездным расписаниям.</p>
-        <p>1.9. По распоряжению центрального диспетчера в исключительных случаях движение может быть организовано
-          по измененному или неограниченному времени пробега (например, при усилении движения во время массовых
-          мероприятий).</p>
-        <p>1.10. Диспетчеры Службы движения имеют право принимать регулировочные меры и отправлять поезда вне расписания
-          по установленному времени пробега, если:
-          — поезд опоздал более 2-х мин. из парка или очередного рейса;
-          — поезд возвращается после простоя в линии или командировки; </p>
-        <p>1.11. Работа по установленному времени пробега на маршруте в целом вводится при выбытии из расписания или
-          недовыпуске 1/3 предусмотренных в расписании поездов.</p>
-        <p>1.12 Из парка и с конечной станции поезд должен отправляться строго по расписанию; прибывать на конечные
-          станции и контрольные пункты допускается с отклонением:
-          — опозданием на +2 мин. или нагоном на −1 мин. на маршрутах, где интервал между поездами более 3 мин.;
-          — ±1 мин. на маршрутах с интервалом менее 3 мин. </p>
-        <p>1.13. По данным «1С. Центр спутникового мониторинга „ГЛОНАСС“» в суточном рапорте диспетчера службы движения
-          записывается:
-          — время выезда и заезда поезда в парк;
-          — время прибытия и отправления поезда с конечной станции;
-          — время прохождения поезда через контрольные пункты;
-          — время постановки на обед и техническую стоянку. </p>
-        <p>1.14. Фактическое время прибытия поезда на конечную станцию — время прибытия на остановочный пункт конечной
-          станции.</p>
-        <p>1.15. Фактическое время прибытия поезда на контрольный пункт — время прибытия на остановку, стрелку,
-          перекресток (середину транспортного узла). </p>
-        <p>1.16. Фактическим временем отправления поезда от конечного пункта считается:
-          — время отправления поезда от этого пункта, если высадка и посадка пассажиров совмещены;
-          — время отправления поезда с пункта посадки пассажиров, если высадка и посадка разобщены.</p>
+
+
+        <div class="ids__space M"></div>
+
+        <p class="loud">С момента выхода из депо поезда движутся по поездным расписаниям.</p>
+        <p class="loud"> Выполнение расписания
+          учитывается по рейсам.</p>
+        <p class="loud"> Учетом и оценкой выполненных рейсов занимается
+          Служба движения.</p>
+        <div class="ids__space M"></div>
+        <div class="ids__text-width">
+
+          <p>По распоряжению центрального диспетчера в исключительных случаях движение может быть организовано
+            по измененному или неограниченному времени пробега (например, при усилении движения во время массовых
+            мероприятий).</p>
+          <p>Диспетчеры Службы движения имеют право принимать регулировочные меры и отправлять поезда вне
+            расписания
+            по установленному времени пробега, если:
+          </p>
+          <ul>
+            <li>поезд опоздал более 2-х мин. из парка или очередного рейса;</li>
+            <li>поезд возвращается после простоя в линии или командировки.</li>
+          </ul>
+          <p>Работа по установленному времени пробега на маршруте в целом вводится при выбытии из расписания или
+            недовыпуске 1/3 предусмотренных в расписании поездов.</p>
+
+          <!-- <aside> -->
+          <div class="ids__space M"></div>
+          <aside>
+            <style>
+              .ids table.disc-demo {
+                tr {
+                  & td:first-child {
+                    text-align: center;
+
+                    & span {
+                      font-size: 7em;
+                      line-height: 0.8;
+                      font-weight: 700;
+
+                      @media (max-width: 768px) {
+                        font-size: 2em;
+                      }
+                    }
+                  }
+                }
+              }
+            </style>
+            <table class="disc-demo">
+              <thead>
+                <tr>
+                  <th>Type</th>
+                  <th></th>
+                  <th>Description</th>
+                  <th>Recommendations</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span>D</span></td>
+                  <td>Dominance</td>
+                  <td>
+                    <p>Assertive, decisive leaders who enjoy challenges, make quick decisions, and prefer direct
+                      com­munication. They thrive in roles requiring strong leadership and rapid results.</p>
+                  </td>
+                  <td>
+                    <p>Set clear goals, provide autonomy, communicate directly, and offer regular recognition.</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span>I</span></td>
+                  <td>Influence</td>
+                  <td>
+                    <p>Enthusiastic and persuasive leaders who excel in social interactions, motivation, and teamwork.
+                      They inspire others and value positive relationships.</p>
+                  </td>
+                  <td>
+                    <p>Engage in team activities, provide frequent recogni­tion, and encourage open, creative
+                      discussions.</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span>S</span></td>
+                  <td>Steadiness</td>
+                  <td>
+                    <p>Calm, reliable leaders who value stability, harmony, and cooperation. They prefer steady
+                      environments and consistent, incremental progress.</p>
+                  </td>
+                  <td>
+                    <p>Offer clear expec­municationtations, maintain a stable environment, and appreciate their
+                      consistent reliability.</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span>C</span></td>
+                  <td>Compliance</td>
+                  <td>
+                    <p>Analytical, syste­matic leaders focused on accuracy, quality, and detail. They excel in
+                      structured settings and careful planning.</p>
+                  </td>
+                  <td>
+                    <p>Provide detailed instructions, allow time for analysis, and recognize their meticulous approach.
+                    </p>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </aside>
+          <p class="">Из парка и с конечной станции поезд должен отправляться строго по расписанию; прибывать
+            на конечные
+            станции и контрольные пункты допускается с отклонением:</p>
+          <ul>
+            <li>опозданием на +2 мин. или нагоном на −1 мин. на маршрутах, где интервал между поездами более 3 мин.;
+            </li>
+            <li>±1 мин. на маршрутах с интервалом менее 3 мин. </li>
+          </ul>
+          <!-- </aside> -->
+          <p>По данным «1С. Центр спутникового мониторинга „ГЛОНАСС“» в суточном рапорте диспетчера службы
+            движения
+            записывается:</p>
+          <ul>
+            <li>время выезда и заезда поезда в парк;</li>
+            <li>время прибытия и отправления поезда с конечной станции;</li>
+            <li>время прохождения поезда через контрольные пункты;</li>
+            <li>время постановки на обед и техническую стоянку. </li>
+          </ul>
+          <p>Фактическое время прибытия поезда на конечную станцию — время прибытия на остановочный пункт конечной
+            станции.</p>
+          <p>Фактическое время прибытия поезда на контрольный пункт — время прибытия на остановку, стрелку,
+            перекресток (середину транспортного узла). </p>
+          <p>Фактическим временем отправления поезда от конечного пункта считается:</p>
+          <ul>
+            <li>время отправления поезда от этого пункта, если высадка и посадка пассажиров совмещены;</li>
+            <li>время отправления поезда с пункта посадки пассажиров, если высадка и посадка разобщены.</li>
+          </ul>
+
+        </div>
 
         <div class="ids__space L"></div>
         <ids-nav-item id="order" label="Порядок оценки рейсов">
