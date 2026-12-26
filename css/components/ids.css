@@ -245,7 +245,7 @@
     padding-right: calc(var(--ids__density) * 1.5em);
     padding-bottom: calc(var(--ids__density) * 0.4em);
     padding-left: calc(var(--ids__density) * 0.5em);
-    /* border-radius: var(--ids__radius-s); */
+    border-radius: var(--ids__radius-s);
 
     @media (width < 768px) {
       padding-right: calc(var(--ids__density) * 0.75em);
