@@ -1,6 +1,6 @@
 .ids__navbar {
     display: block;
-    position: fixed;
+    /* position: fixed; */
     top: 0.3em;
     left: 0.3em;
     z-index: 1;
@@ -28,7 +28,8 @@
     }
 
     a {
-        padding: 0.2em 0.5em 0.2em 0.3em;
+        /* padding: 0.2em 0.5em 0.2em 0.3em; */
+        padding: 0.2em 0.5em 0.2em 0em;
         border-radius: var(--ids__radius-s);
         display: block;
         text-decoration: none;
@@ -42,22 +43,23 @@
 .ids__navbar .current {
 
     a {
-        background-color: color-mix(in srgb, var(--ids__link) 10%, transparent);
+        /* background-color: color-mix(in srgb, var(--ids__link) 10%, transparent); */
 
         @media (width < 768px) {
             background-color: transparent;
         }
 
         &:hover {
-            background-color: color-mix(in srgb, var(--ids__hover) 10%, transparent);
+            /* background-color: color-mix(in srgb, var(--ids__hover) 10%, transparent); */
+
             @media (width < 768px) {
-            background-color: transparent;
-        }
+                background-color: transparent;
+            }
         }
     }
 
 
 
 }
-.ids__nav-item {
-}
+
+.ids__nav-item {}
