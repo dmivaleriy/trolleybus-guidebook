@@ -45,28 +45,29 @@
   </header>
 
   <main>
-    <div class="ids__space L"></div>
-    <!-- <ids-navbar></ids-navbar> -->
-    <div class="ids__wrapper ">
-      <h1 class="logo">Справочник <br>водителя<br>троллейбуса
-      </h1>
-      <div class="section" id="intro">
-        <!-- <div class="ids__space M"></div>
+    <div class="ids__space M"></div>
+    <div class="ids__wrapper L">
+      <h1 class="logo">Справочник <br>водителя <br class="br-mobile">троллейбуса</h1>
+      <!-- <h3 class="logo">Справочник водителя <br class="br-mobile">троллейбуса</h3> -->
+
+      <!-- <div class="section" id="intro">
+        <div class="ids__space S"></div>
         <div class="ids__text-width">
           <p class="logo">Информация для интересующихся, курсантов и профессионалов.</p>
-        </div> -->
-      </div>
+        </div>
+      </div> -->
     </div>
 
 
-    <!-- <div class="ids__space L"></div> -->
-    <div class="ids__space XL"></div>
-    <div class="ids__wrapper">
-      <h2>План обучения</h2>
+    <div class="ids__space L"></div>
+    <!-- <div class="ids__space XL"></div> -->
+    <div class="ids__wrapper L">
+      <h3>План обучения</h3>
       <ids-nav-item id="schedule" label="Программа">
         <div class="ids__text-width">
 
-          <p class="">Обучение длится 5,5 месяцев. Результат — квалификация водителя троллейбуса III класса, III группа
+          <p class="">Обучение длится 5,5 месяцев. Результат — квалификация водителя
+            троллейбуса III класса, III группа
             по электро&shy;безопасности (до 1000 В), водительское удостоверение категории Tb.
           </p>
 
@@ -77,9 +78,12 @@
       </ids-nav-item>
     </div>
     <div class="ids__space S"></div>
-    <aside class="path">
+    <!-- <aside class="path"> -->
 
-      <div class="ids__space M"></div>
+    <div class="ids__space M"></div>
+
+    <div class="ids__wrapper L scrollable">
+
       <div class="scrollable">
         <div class="scrollable__in">
 
@@ -87,14 +91,15 @@
 
         </div>
       </div>
-      <div class="ids__space M"></div>
-    </aside>
+    </div>
+    <div class="ids__space M"></div>
+    <!-- </aside> -->
 
     <!-- <div class="ids__space L"></div> -->
-    <div class="ids__wrapper">
+    <div class="ids__wrapper L">
       <!-- <div class="ids__text-width">
         <ids-nav-item id="notes" label="Конспекты">
-          <h2>Как всё устроено</h2>
+          <h3>Как всё устроено</h3>
         </ids-nav-item>
       </div>
 
@@ -137,7 +142,7 @@
       <!-- <div class="ids__space L"></div>
       <div class="ids__text-width">
         <ids-nav-item id="notes" label="Конспекты">
-          <h2>Оказание первой помощи</h2>
+          <h3>Оказание первой помощи</h3>
         </ids-nav-item>
       </div> -->
       <!--       <div class="ids__text-width">
@@ -151,48 +156,71 @@
       <!--  <div class="ids__space L"></div>
       <div class="ids__text-width">
         <ids-nav-item id="notes" label="Конспекты">
-          <h2>Правила дорожного движения</h2>
+          <h3>Правила дорожного движения</h3>
         </ids-nav-item>
       </div> -->
-      <!-- <img class="emerge" src="images/pdd.jpg" alt="…"> -->
 
 
       <div class="ids__space L"></div>
-      <div class="ids__text-width">
-        <ids-nav-item id="notes" label="Конспекты">
-          <h2>Конспекты</h2>
-        </ids-nav-item>
-      </div>
 
       <!-- <div class="ids__sequence-item"> -->
+      <div class="two-column-text">
+        <div class="first-column">
+          <div class="ids__text-width">
+            <ids-nav-item id="notes" label="Конспекты">
+              <h3>Как все устроено</h3>
+            </ids-nav-item>
+          </div>
+          <a href="pages/movement.html">
+            <h4>Организация движения</h4>
+          </a>
 
-      <a href="pages/movement.html">
-        <h3>Организация движения</h3>
-      </a>
+          <!--       <a href="pages/electro.html">
+        <h4>Электроснабжение</h4>
+      </a> -->
+          <h4 class="empty">Электроснабжение<span class="soon">Скоро</span></h4>
 
-      <a href="pages/electro.html">
-        <h3>Электроснабжение</h3>
-      </a>
-      <a href="pages/pnevmo.html">
-        <h3>Пневмооборудование</h3>
-      </a>
+          <h4 class="empty">Пневмооборудование<span class="soon">Скоро</span></h4>
 
-      <div class="ids__space L"></div>
-      <div class="ids__text-width">
-        <ids-nav-item id="notes" label="Конспекты">
-          <h2>Прочее</h2>
-        </ids-nav-item>
+          <!--       <a href="pages/pnevmo.html">
+        <h4>Пневмооборудование</h4>
+      </a> -->
+
+          <div class="ids__space M"></div>
+          <div class="ids__text-width">
+            <ids-nav-item id="notes" label="Конспекты">
+              <h3>Медицина и психология</h3>
+            </ids-nav-item>
+          </div>
+          <h4 class="empty">Оказание первой помощи<span class="soon">Скоро</span></h4>
+          <h4 class="empty">Психофизиология<span class="soon">Скоро</span></h4>
+
+          <div class="ids__space M"></div>
+          <div class="ids__text-width">
+            <ids-nav-item id="notes" label="Конспекты">
+              <h3>Правила <br class="br-mobile">и законодательство</h3>
+            </ids-nav-item>
+          </div>
+          <h4 class="empty">Трудовой кодекс<span class="soon">Скоро</span></h4>
+          <h4 class="empty">Безопасность дорожного <br class="br-mobile">движения<span class="soon">Скоро</span>
+          </h4>
+
+          <h4 class="empty">Охрана труда<span class="soon">Скоро</span></h4>
+
+        </div>
+        <div class="second-column picture"><img class="emerge" src="images/tb.jpg" alt="…"></div>
       </div>
-      <a href="pages/kodeks.html">
-        <h3>Трудовой кодекс</h3>
+
+      <!-- <a href="pages/kodeks.html">
+        <h4>Трудовой кодекс</h4>
       </a>
       <a href="pages/first-aid.html">
-        <h3>Оказание первой помощи</h3>
+        <h4>Оказание первой помощи</h4>
       </a>
 
       <a href="pages/psycho.html">
-        <h3>Психофизиология</h3>
-      </a>
+        <h4>Психофизиология</h4>
+      </a> -->
 
 
       <!-- <div class="ids__sequence-item"> -->
@@ -201,7 +229,7 @@
 
       <!-- <div class="ids__sequence-item">
         <a href="">
-          <h3>Охрана труда</h3>
+          <h4>Охрана труда</h4>
         </a>
       </div> -->
 
