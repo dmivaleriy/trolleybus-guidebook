@@ -151,6 +151,10 @@ footer {
 
 /* Горизонтальная прокрутка картинок */
 .scrollable {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+
   --fadeSize: calc(var(--ids__density) * 0.6rem);
   width: 100%;
   position: relative;
@@ -194,7 +198,7 @@ footer {
 }
 
 .scrollable__in img {
-  min-width: 900px;
+  min-width: 768px;
   padding: 0 var(--fadeSize);
   /* Обязательно задаём минимальную ширину содержимого, чтобы оно не ужималось больше нужного по ширине контейнера  */
 }
