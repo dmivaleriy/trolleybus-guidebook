@@ -1,5 +1,5 @@
 .ids {
-  hyphens: auto;
+  /* hyphens: auto; */
 
   & a {
     color: var(--ids__link);
@@ -60,13 +60,31 @@
     }
   }
 
+  & num {
+    font-variant-numeric: tabular-nums;
+    width: 5em;
+    /* background-color: tomato; */
+    transform: translateX(-5em);
+    position: absolute;
+    text-align: right;
+    color: var(--ids__color-gray-400);
+    padding-right: calc(var(--ids__density) * 0.5em);
+
+    &:after {
+      /* position: absolute; */
+      /* right: 0; */
+      /* content: ""; */
+    }
+
+    @media (width < 768px) {
+      visibility: hidden;
+    }
+  }
+
   & p {
     margin-top: 0;
     margin-bottom: calc(var(--ids__density) * 0.4em);
 
-    &.i {
-      font-style: italic;
-    }
 
     &.loud {
       /* hyphens: auto; */
