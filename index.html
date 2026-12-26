@@ -15,6 +15,13 @@
       }
     })();
   </script>
+  <script>
+    function getRandomInt(min, max) {
+      min = Math.ceil(min);
+      max = Math.floor(max);
+      return Math.floor(Math.random() * (max - min)) + min; // The maximum is exclusive and the minimum is inclusive
+    }
+  </script>
   <script src="js/emerge.js"></script>
   <link rel="stylesheet" href="css/tokens/palette.css">
   <link rel="stylesheet" href="css/tokens/colors.css">
@@ -59,8 +66,8 @@
     </div>
 
 
-    <div class="ids__space L"></div>
-    <!-- <div class="ids__space XL"></div> -->
+    <!-- <div class="ids__space L"></div> -->
+    <div class="ids__space XL"></div>
     <div class="ids__wrapper L">
       <h3>План обучения</h3>
       <ids-nav-item id="schedule" label="Программа">
@@ -208,7 +215,13 @@
           <h4 class="empty">Охрана труда<span class="soon">Скоро</span></h4>
 
         </div>
-        <div class="second-column picture"><img class="emerge" src="images/tb.jpg" alt="…"></div>
+        <div class="second-column picture">
+          <!-- <img class="emerge" src="images/tb.jpg" alt="…"> -->
+          <script>
+            document.write('<img src="images/tb/tb' + getRandomInt(1, 15) + '.jpg">')
+
+          </script>
+        </div>
       </div>
 
       <!-- <a href="pages/kodeks.html">

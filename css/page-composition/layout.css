@@ -240,7 +240,8 @@ footer {
     width: 35%;
 
     &.picture {
-      width: 60%;
+      /* max-height: 50px; */
+      /* width: 60%; */
       transform: translateY(0.25em);
       /* height: 100%; */
 
