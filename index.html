@@ -61,7 +61,7 @@
       <div class="section" id="intro">
         <div class="ids__space S"></div>
         <div class="ids__text-width">
-          <p class="logo">Информация для интересующихся, курсантов и профессионалов.</p>
+          <!-- <p class="logo">Информация для интересующихся, курсантов и профессионалов.</p> -->
         </div>
       </div>
     </div>
@@ -172,8 +172,8 @@
       <div class="ids__space L"></div>
 
       <!-- <div class="ids__sequence-item"> -->
-      <div class="two-column-text">
-        <div class="first-column">
+      <div class="two-column">
+        <div class="first-column library">
           <div class="ids__text-width">
             <ids-nav-item id="notes" label="Конспекты">
               <h3>Как всё устроено</h3>
@@ -183,16 +183,16 @@
             <h4>Организация движения</h4>
           </a>
 
-          <!--       <a href="pages/electro.html">
-        <h4>Электроснабжение</h4>
-      </a> -->
-          <h4 class="empty">Электроснабжение<span class="soon">Скоро</span></h4>
+          <a href="pages/electro.html">
+            <h4>Электроснабжение</h4>
+          </a>
+          <!-- <h4 class="empty">Электроснабжение<span class="soon">Скоро</span></h4> -->
 
-          <h4 class="empty">Пневмооборудование<span class="soon">Скоро</span></h4>
+          <!-- <h4 class="empty">Пневмооборудование<span class="soon">Скоро</span></h4> -->
 
-          <!--       <a href="pages/pnevmo.html">
-        <h4>Пневмооборудование</h4>
-      </a> -->
+          <a href="pages/pnevmo.html">
+            <h4>Пневмооборудование</h4>
+          </a>
 
           <div class="ids__space M"></div>
           <div class="ids__text-width">
@@ -209,70 +209,54 @@
               <h3>Правила <br class="br-mobile">и законодательство</h3>
             </ids-nav-item>
           </div>
-          <h4 class="empty">Трудовой кодекс<span class="soon">Скоро</span></h4>
+          <a href="pages/kodeks.html">
+            <h4>Трудовой кодекс</h4>
+          </a>
+          <!-- <h4 class="empty">Трудовой кодекс<span class="soon">Скоро</span></h4> -->
           <h4 class="empty">Безопасность дорожного <br class="br-mobile">движения<span class="soon">Скоро</span>
           </h4>
 
           <h4 class="empty">Охрана труда<span class="soon">Скоро</span></h4>
           <h4 class="empty">Правила дорожного движения<span class="soon">Скоро</span></h4>
-
         </div>
-        <div class="second-column picture">
+
+        <!-- <div class="ids__space S"></div> -->
+        <!-- <aside> -->
+        <div class="second-column library">
+          <h3>Библиотека</h3>
+          <div class="ids__sequence M gap-M">
+
+            <div class="ids__sequence-item">
+              <a href="pdf/example.pdf">
+                <figure style="margin:0;padding:0">
+                  <img src="images/books/afanasiev.jpg" alt="Контактные сети трамвая и троллейбуса" />
+                  <figcaption>Контактные сети трамвая и троллейбуса</figcaption>
+                </figure>
+              </a>
+            </div>
+            <div class="ids__sequence-item">
+              <a href="pdf/example.pdf">
+
+                <figure style="margin:0;padding:0">
+                  <img src="images/books/kogan.jpg" alt="Устройство и эксплуатация троллейбуса" />
+                  <figcaption>Устройство и эксплуатация троллейбуса</figcaption>
+                </figure>
+              </a>
+            </div>
+          </div>
           <!-- <img class="emerge" src="images/tb.jpg" alt="…"> -->
-          <script>
-            document.write('<img src="images/tb/tb' + getRandomInt(1, 15) + '.jpg">')
-
-          </script>
+          <!--  <script>
+              document.write('<img src="images/tb/tb' + getRandomInt(1, 15) + '.jpg">')
+              
+            </script> -->
         </div>
+        <!-- </aside> -->
+
       </div>
+    </div>
     </div>
 
 
-    <div class="ids__space L"></div>
-    <aside class="path">
-      <div class="ids__space M"></div>
-      <div class="ids__wrapper L">
-
-        <h3>Библиотека</h3>
-
-        <ids-nav-item id="schedule" label="Программа">
-          <div class="ids__text-width">
-
-            <!--  <p class="">Обучение длится 5,5 месяцев. Результат — квалификация водителя
-              троллейбуса III класса, III группа
-              по электро&shy;безопас&shy;ности, водительское удостоверение категории Tb.
-            </p> -->
-
-            <!--   <p class="">Во время теоретического обучения и учебной езды без пассажиров выплачивается стипендия. Учебная
-        езда с пассажирами оплачивается 45 000 ₽.
-      </p> -->
-
-        </ids-nav-item>
-        <div class="ids__space S"></div>
-        <div class="ids__sequence M gap-M">
-
-          <div class="ids__sequence-item">
-            <a href="pdf/example.pdf">
-              <figure style="margin:0;padding:0">
-                <img src="images/books/afanasiev.jpg" alt="Контактные сети трамвая и троллейбуса" />
-                <figcaption>Контактные сети трамвая и троллейбуса</figcaption>
-              </figure>
-            </a>
-          </div>
-          <div class="ids__sequence-item">
-            <a href="pdf/example.pdf">
-
-              <figure style="margin:0;padding:0">
-                <img src="images/books/kogan.jpg" alt="Устройство и эксплуатация троллейбуса" />
-                <figcaption>Устройство и эксплуатация троллейбуса</figcaption>
-              </figure>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <div class="ids__space M"></div>
-    </aside>
 
     <!-- <a href="pages/kodeks.html">
         <h4>Трудовой кодекс</h4>

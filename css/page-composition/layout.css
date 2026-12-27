@@ -218,32 +218,25 @@ footer {
   }
 }
 
-/* Две колонки текста */
-.two-column-text {
+/* Две колонки */
+.two-column {
   display: flex;
   gap: var(--ids__spacer-m);
-  /* background-color: chartreuse; */
+  /* background-color: darkblue; */
+
+  /* Текстовые заметки справа */
+  &.text {
+    /* background-color: chartreuse; */
+  }
+
   /* width: 5%; */
 
   & .first-column {
     /* background-color: rgb(255, 208, 0); */
     width: 65%;
 
-    @media (width < 768px) {
-      width: 100%;
-    }
-  }
-
-  & .second-column {
-    /* background-color: rgb(0, 136, 255); */
-    flex-wrap: nowrap;
-    width: 35%;
-
-    &.picture {
-      /* max-height: 50px; */
-      /* width: 60%; */
-      transform: translateY(0.25em);
-      /* height: 100%; */
+    &.library {
+      width: 50%;
 
       @media (width < 768px) {
         width: 100%;
@@ -255,11 +248,38 @@ footer {
     }
   }
 
+  & .second-column {
+    /* background-color: rgb(0, 136, 255); */
+    flex-wrap: nowrap;
+    width: 35%;
+
+    &.library {
+      /* max-height: 50px; */
+      width: 50%;
+      background-color: var(--ids__surface);
+      border-radius: 1em;
+      padding: 1.15em;
+      /* margin: -1.15em; */
+      /* transform: translateY(0.25em); */
+      /* height: 100%; */
+      margin: -1.15em;
+
+      @media (width < 768px) {
+        margin: 0;
+        width: 100%;
+      }
+    }
+
+    @media (width < 768px) {
+      /* width: 100%; */
+    }
+  }
+
   @media (width < 768px) {
     flex-wrap: wrap;
-    gap: var(--ids__spacer-s);
+    /* gap: var(--ids__spacer-s); */
     /* flex-direction: column; */
-    /* columns: 1; */
+    columns: 1;
   }
 }
 

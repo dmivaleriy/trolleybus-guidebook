@@ -1,5 +1,5 @@
 .ids {
-  hyphens: auto;
+  /* hyphens: auto; */
 
   & a {
     color: var(--ids__link);
@@ -85,6 +85,15 @@
     margin-top: 0;
     margin-bottom: calc(var(--ids__density) * 0.4em);
 
+    &.content {
+      font-size: 0.8em;
+      margin-bottom: calc(var(--ids__density) * 0.25em);
+      /* margin-bottom: 0; */
+
+      @media (width < 768px) {
+        font-size: 1em;
+      }
+    }
 
     &.loud {
       /* hyphens: auto; */
@@ -196,7 +205,8 @@
     margin-bottom: 0.5em;
 
     &.empty {
-      color: var(--ids__color-gray-600);
+      /* color: var(--ids__color-gray-200); */
+      color: var(--ids__surface);
       /* background-color: tomato; */
     }
   }
@@ -395,9 +405,7 @@
   /* width: fit-content; */
   display: inline-block;
   color: var(--ids__color-gray-950);
-
-  /* background-color: var(--ids__mark); */
-  background-color: color-mix(in srgb, var(--ids__mark) 100%, transparent);
+  background-color: color-mix(in srgb, var(--ids__mark) 50%, transparent);
   padding: 0.2em 0.35em 0.2em 0.45em;
   border-radius: 0.25em;
   /* font-weight: 500; */
