@@ -8,16 +8,18 @@
     @media (width < 768px) {
         position: static;
         /* margin: 1em 0; */
-        margin: 0;
+        /* margin: 0; */
     }
 }
 
 .ids__navbar ul li {
     font-size: 0.8em;
-    border: solid var(--ids__border-width-s) transparent;
+    /* font-weight: 600; */
+    /* border: solid var(--ids__border-width-s) transparent; */
 
     padding: 0;
-    margin-bottom: 0;
+    /* margin-bottom: 0; */
+    margin-bottom: calc(var(--ids__density) * 0.15em);
 
     &::before {
         content: '';

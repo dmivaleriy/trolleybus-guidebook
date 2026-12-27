@@ -251,7 +251,7 @@ footer {
   & .second-column {
     /* background-color: rgb(0, 136, 255); */
     flex-wrap: nowrap;
-    width: 35%;
+    width: 30%;
 
     &.library {
       /* max-height: 50px; */
@@ -270,8 +270,16 @@ footer {
       }
     }
 
+    &.picture {
+      /* width: 30%; */
+
+      @media (width < 768px) {
+        width: 100%;
+      }
+    }
+
     @media (width < 768px) {
-      /* width: 100%; */
+      width: 100%;
     }
   }
 
