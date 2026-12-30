@@ -271,7 +271,9 @@ footer {
     }
 
     &.picture {
-      width: 30%;
+      width: 35%;
+      margin-left: auto;
+
       /* background-color: darkgoldenrod; */
       /* border-radius: 1em; */
       /* height: 40em; */
