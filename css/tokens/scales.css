@@ -14,8 +14,8 @@
   --ids__gap-m: 1rem;
   --ids__gap-l: 1.5rem;
 
-  --ids__radius-s: 0.2em;
-  --ids__radius-m: 0.3em;
+  --ids__radius-s: 0.5em;
+  --ids__radius-m: 1em;
   --ids__radius-pill: 9999px;
 
   /* Радиус сквиркла .ids__rounded. Можно переопределять локально. */
