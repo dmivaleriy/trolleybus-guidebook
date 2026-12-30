@@ -250,7 +250,7 @@ footer {
 
   & .second-column {
     /* background-color: rgb(0, 136, 255); */
-    flex-wrap: nowrap;
+    /* flex-wrap: nowrap; */
     width: 30%;
 
     &.library {
@@ -271,7 +271,10 @@ footer {
     }
 
     &.picture {
-      /* width: 30%; */
+      width: 30%;
+      /* background-color: darkgoldenrod; */
+      /* border-radius: 1em; */
+      /* height: 40em; */
 
       @media (width < 768px) {
         width: 100%;
@@ -329,6 +332,14 @@ footer {
 /* Mobile-only line break: use <br class="br-mobile"> */
 .br-mobile {
   display: none;
+}
+
+.br-desktop {
+  display: block;
+
+  @media (width < 767px) {
+    display: none;
+  }
 }
 
 @media (width < 767px) {

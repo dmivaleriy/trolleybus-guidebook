@@ -63,12 +63,14 @@
   & num {
     font-variant-numeric: tabular-nums;
     width: 5em;
+    /* font-size: 0.8em; */
     /* background-color: tomato; */
     transform: translateX(-5em);
     position: absolute;
     text-align: right;
-    color: var(--ids__color-gray-400);
-    padding-right: calc(var(--ids__density) * 0.5em);
+    /* padding-right: calc(var(--ids__density) * 0.5em); */
+    padding-right: 15px;
+    color: color-mix(in srgb, var(--ids__text) 30%, transparent);
 
     &:after {
       /* position: absolute; */
@@ -77,7 +79,13 @@
     }
 
     @media (width < 768px) {
-      visibility: hidden;
+      /* width: 0; */
+      padding-right: .5rem;
+      text-align: left;
+      position: relative;
+      width: 0;
+      /* transform: translateX(10px); */
+      /* visibility: hidden; */
     }
   }
 
@@ -223,11 +231,13 @@
   }
 
   & h6 {
+
     font-size: 0.8em;
     text-transform: uppercase;
-    letter-spacing: 0.05em;
+    letter-spacing: 0.075em;
     line-height: var(--ids__density);
     margin-bottom: 0.5em;
+    color: color-mix(in srgb, var(--ids__text) 30%, transparent);
   }
 
   & strong,
@@ -406,6 +416,7 @@
 }
 
 .soon {
+  visibility: hidden;
   font-size: .65em;
   /* width: fit-content; */
   display: inline-block;
