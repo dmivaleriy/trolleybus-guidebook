@@ -224,8 +224,9 @@
     margin-bottom: 0.5em;
 
     &.empty {
+      color: color-mix(in srgb, var(--ids__text) 15%, transparent);
       /* color: var(--ids__color-gray-200); */
-      color: var(--ids__surface);
+      /* color: var(--ids__surface); */
       /* background-color: tomato; */
     }
   }
