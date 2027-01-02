@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <title>Тест</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 640px;
+      margin: 40px auto;
+    }
+
+    .counter {
+      color: #888;
+      font-size: 14px;
+    }
+
+    .option {
+      display: block;
+      width: 100%;
+      margin: 8px 0;
+      padding: 12px;
+      font-size: 16px;
+      text-align: left;
+      cursor: pointer;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    .option:hover {
+      border-color: #666;
+    }
+
+    .option.correct {
+      border-color: #2c8;
+      background: #e8faf2;
+    }
+
+    .option.wrong {
+      border-color: #d44;
+      background: #fdecec;
+    }
+
+    .comment {
+      margin-top: 12px;
+      padding: 12px;
+      border-radius: 8px;
+      background: #fff7e0;
+      display: none;
+    }
+
+    .comment.wrong {
+      display: block;
+      background: #fdecec;
+    }
+
+    .next {
+      margin-top: 16px;
+      padding: 10px 24px;
+      display: none;
+    }
+
+    .result {
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .result.pass {
+      background: #e8faf2;
+      color: #1a7a4c;
+      border: 1px solid #2c8;
+    }
+
+    .result.fail {
+      background: #fdecec;
+      color: #a02020;
+      border: 1px solid #d44;
+    }
+
+    #confetti {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 999;
+    }
+
+    #history {
+      margin-top: 16px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .clear {
+      margin-top: 8px;
+      font-size: 13px;
+      color: #888;
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    .debug {
+      margin-top: 12px;
+      padding: 8px 16px;
+      font-size: 14px;
+      color: #666;
+      background: #f4f4f4;
+      border: 1px dashed #aaa;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="counter" id="counter"></div>
+  <h2 id="question"></h2>
+  <div id="options"></div>
+  <div class="comment" id="comment"></div>
+  <button class="next" id="next">Следующий вопрос</button>
+  <div class="result" id="result"></div>
+
+  <canvas id="confetti"></canvas>
+
+  <input type="file" id="csvFile" accept=".csv,.txt" style="margin-top:24px" title="Файл с вопросами (CSV)">
+
+  <div id="history"></div>
+  <button class="next" id="saveResults" style="display:inline-block">Скачать результаты</button>
+
+  <button class="debug" id="testConfetti">Конфетти (тест)</button>
+
+  <script>
+    // ----- НАСТРОЙКИ -----
+    const PASS_SCORE = 3;      // минимум верных ответов для «Пройден»
+    const STORAGE_KEY = "quizResults"; // ключ localStorage
+    const MAX_HISTORY = 50;    // сколько попыток хранить
+
+    // Вопросы по умолчанию: [вопрос, в1, в2, в3, номер верного, комментарий]
+    const defaultData = [
+      ["Сколько будет 2+2?", "3", "4", "5", 2, "Считаем на пальцах: 2 и ещё 2 — четыре."],
+      ["Столица Франции?", "Берлин", "Париж", "Рим", 2, "Париж — столица Франции с X века."],
+      ["Сколько цветов в радуге по русской традиции?", "5", "6", "7", 3, "Каждый охотник желает знать, где сидит фазан — 7 цветов."],
+      ["Самое глубокое озеро мира?", "Байкал", "Виктория", "Каспий", 1, "Байкал — глубина более 1600 метров."],
+      ["Сколько минут в одном часе?", "30", "60", "90", 2, "В часе 60 минут, в минуте 60 секунд."]
+    ];
+
+    let questions = [], current = 0, score = 0;
+
+    const $ = id => document.getElementById(id);
+
+    function parseCSV(text) {
+      return text.trim().split(/\r?\n/).slice(1).map(line =>
+        line.split(";").map(cell => cell.trim().replace(/^"|"$/g, ""))
+      ).filter(row => row[0]);
+    }
+
+    function start(data) {
+      questions = data;
+      current = 0; score = 0;
+      $("result").textContent = "";
+      $("result").className = "result";
+      show();
+    }
+
+    function show() {
+      const q = questions[current];
+      $("counter").textContent = `Вопрос ${current + 1} из ${questions.length}`;
+      $("question").textContent = q[0];
+      $("comment").className = "comment";
+      $("comment").textContent = "";
+      $("next").style.display = "none";
+
+      const box = $("options");
+      box.innerHTML = "";
+      q.slice(1, 5).forEach((text, i) => {
+        if (!text) return;
+        const btn = document.createElement("button");
+        btn.className = "option";
+        btn.textContent = text;
+        btn.onclick = () => answer(i + 1, btn);
+        box.appendChild(btn);
+      });
+    }
+
+    function answer(num, btn) {
+      const q = questions[current];
+      const correct = Number(q[4]);
+      document.querySelectorAll(".option").forEach(b => b.disabled = true);
+
+      if (num === correct) {
+        score++;
+        btn.classList.add("correct");
+      } else {
+        btn.classList.add("wrong");
+        document.querySelectorAll(".option")[correct - 1]?.classList.add("correct");
+        const c = $("comment");
+        c.textContent = "Неверно. " + (q[5] || "");
+        c.classList.add("wrong");
+      }
+
+      $("next").style.display = "inline-block";
+    }
+
+    const nextHandler = () => {
+      current++;
+      current < questions.length ? show() : finish();
+    };
+
+    $("next").onclick = nextHandler;
+
+    function finish() {
+      $("counter").textContent = "Тест завершён";
+      $("question").textContent = `Результат: ${score} из ${questions.length}`;
+      $("options").innerHTML = "";
+
+      const passed = score >= PASS_SCORE;
+      const r = $("result");
+      r.textContent = passed
+        ? `✔ Пройден: ${score} из ${questions.length} (минимум ${PASS_SCORE})`
+        : `✘ Не пройден: ${score} из ${questions.length}, нужно минимум ${PASS_SCORE}`;
+      r.classList.add(passed ? "pass" : "fail");
+
+      saveResult(passed);          // запись в localStorage
+      if (passed) confetti();
+
+      const n = $("next");
+      n.style.display = "inline-block";
+      n.textContent = "Пройти заново";
+      n.onclick = () => {
+        n.textContent = "Следующий вопрос";
+        n.onclick = nextHandler;
+        start(questions);
+      };
+    }
+
+    // ---------- История результатов в localStorage ----------
+    function getHistory() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"); }
+      catch { return []; }
+    }
+
+    function saveResult(passed) {
+      const h = getHistory();
+      h.push({
+        date: new Date().toLocaleString("ru-RU"),
+        score: score,
+        total: questions.length,
+        passed: passed ? "Пройден" : "Не пройден"
+      });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(h.slice(-MAX_HISTORY)));
+      renderHistory();
+    }
+
+    function renderHistory() {
+      const h = getHistory();
+      $("history").innerHTML = h.length
+        ? "<b>История попыток:</b><br>" +
+        h.map(r => `${r.date} — ${r.score}/${r.total} (${r.passed})`).join("<br>")
+        : "";
+    }
+
+    // Кнопка выгрузки в CSV (BOM — для кириллицы в Excel)
+    $("saveResults").onclick = () => {
+      const rows = [["Дата", "Счёт", "Всего", "Итог"],
+      ...getHistory().map(r => [r.date, r.score, r.total, r.passed])];
+      const csv = "\uFEFF" + rows.map(r => r.join(";")).join("\n");
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+      a.download = "test_results.csv";
+      a.click();
+      URL.revokeObjectURL(a.href);
+    };
+
+    // ---------- Конфетти (летят, пока не улетят за экран) ----------
+    function confetti() {
+      const canvas = $("confetti");
+      const ctx = canvas.getContext("2d");
+      canvas.width = innerWidth;
+      canvas.height = innerHeight;
+
+      const colors = ["#f94144", "#f3722c", "#f9c74f", "#90be6d", "#43aa8b", "#577590", "#c77dff"];
+      const pieces = Array.from({ length: 150 }, () => ({
+        x: Math.random() * canvas.width,
+        y: -20 - Math.random() * canvas.height * 0.5,
+        w: 6 + Math.random() * 8,
+        h: 8 + Math.random() * 10,
+        vy: 2 + Math.random() * 3,
+        vx: -1.5 + Math.random() * 3,
+        rot: Math.random() * Math.PI * 2,
+        vr: -0.1 + Math.random() * 0.2,
+        color: colors[Math.floor(Math.random() * colors.length)]
+      }));
+
+      (function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        let alive = false;
+        for (const p of pieces) {
+          p.y += p.vy;
+          p.x += p.vx + Math.sin(p.rot) * 0.5;
+          p.rot += p.vr;
+          if (p.y < canvas.height + 20) alive = true;
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          ctx.restore();
+        }
+        // крутимся, пока хотя бы одна частица на экране
+        if (alive) requestAnimationFrame(draw);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+      })();
+    }
+
+    // Кнопка отладки: запускает конфетти без прохождения теста
+    $("testConfetti").onclick = confetti;
+
+    // Загрузка вопросов из файла
+    $("csvFile").onchange = e => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => start(parseCSV(reader.result));
+      reader.readAsText(file, "utf-8");
+    };
+
+    renderHistory();   // показываем прошлые попытки при открытии страницы
+    start(defaultData);
+  </script>
+</body>
+
+</html>
