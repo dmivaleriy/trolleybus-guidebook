@@ -1,0 +1,47 @@
+/* Таблица классификации нарушений расписания */
+.useful {
+  table-layout: fixed;
+  width: 100%;
+
+  @media (width < 767px) {
+
+    hyphens: auto;
+  }
+}
+
+.useful td:first-child span,
+.useful td:nth-child(2) span {
+  font-size: 1.25em;
+  line-height: 0.8;
+  font-weight: 700;
+}
+
+.useful th:nth-child(1) {
+  /* width: 17em; */
+}
+
+.useful th:nth-child(2) {
+  /* width: 85%; */
+}
+
+.useful th:nth-child(3),
+.useful td:nth-child(3) {
+  /* padding-left: 1em; */
+}
+
+/* Мобильная версия */
+@media (max-width: 768px) {
+
+  .useful td:first-child span,
+  .useful td:nth-child(2) span {
+    font-size: 1.25em;
+  }
+
+  .useful th:nth-child(1) {
+    width: 8em;
+  }
+
+  .useful th:nth-child(2) {
+    width: 5em;
+  }
+}

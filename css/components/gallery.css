@@ -2,14 +2,14 @@
 
 ids-gallery,
 .ids__gallery {
-    /* display: flex; */
+    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    gap: 5em;
+    gap: 1em;
 
 
     figure {
-        flex: 0 0 5em;
+        /* flex: 0 0 5em; */
 
         &:focus-within:has(a:focus-visible) {
             outline: var(--ids__border-width-m) solid var(--ids__link);
@@ -28,7 +28,7 @@ ids-gallery,
         }
 
         figcaption {
-            /* margin-right: -25%; */
+            margin-right: -25%;
         }
     }
 }
